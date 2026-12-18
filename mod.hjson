@@ -1,0 +1,9 @@
+name: scheme-size-lite
+displayName: "Scheme Size Lite"
+subtitle: "Bigger schematics. Nothing else."
+description: "Raises the schematic size limit to 512x512 and lets the game load, save, import and export schematics that large.\n\nNo HUD, no buttons, no keybinds, no tools. Remove or disable the other Scheme Size mods, only one of them can replace the schematic loader.\n\nSchematics with a side longer than 128 are stored as .mtls files, because the vanilla loader can't read them. Existing .mtls files from Scheme Size keep working, and oversized .msch files are renamed to .mtls automatically.\n\nBased on Scheme Size by xzxADIxzx and the port by 00SunRay00 and RE2b2m22, licensed under GPL-3.0."
+author: "xzxADIxzx, 00SunRay00, RE2b2m22"
+minGameVersion: 160
+version: 1.0.0
+hidden: true
+main: schemelite.SchemeSizeLite
