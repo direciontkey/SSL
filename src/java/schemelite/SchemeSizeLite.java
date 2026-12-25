@@ -43,8 +43,6 @@ public class SchemeSizeLite extends Mod {
         // second pass over the schematics folder, in case the game loaded the schematics again after our loader ran
         loader.loadLarge();
 
-        // the vanilla dialog can't import schematics bigger than 128x128
-        ui.schematics = new LargeSchematicsDialog();
 
         if (loader.converted > 0) ui.showOkText("@rename.name", "@rename.text", () -> {});
     }
